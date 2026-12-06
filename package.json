@@ -1,0 +1,14 @@
+{
+  "name": "tidal-spotify-sync",
+  "version": "1.0.0",
+  "description": "Sync playlists between Tidal and Spotify, in either or both directions",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "bin": { "playlist-sync": "src/cli.js" },
+  "scripts": {
+    "start": "node src/cli.js",
+    "test": "node --test"
+  },
+  "engines": { "node": ">=22" }
+}
